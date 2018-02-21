@@ -14,7 +14,7 @@
 
 [[preparation data material]]
 
-[[Indexierung]]
+[[indexing]]
 
 [[Recherche]]
 
