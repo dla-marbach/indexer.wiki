@@ -12,7 +12,7 @@
 
 # usage
 
-[[Vorbereitung Datenmaterial]]
+[[preparation data material]]
 
 [[Indexierung]]
 
