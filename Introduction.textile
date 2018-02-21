@@ -19,6 +19,6 @@ Die Zugänge vollständiger Autoren-PCs in der jüngeren Zeit zeigen aber, dass 
 
 Exemplarisch wird dies deutlich am Nachlass des Medien- und Literaturwissenschaftlers Friedrich Kittler (1943–2011): 756 replizierte Datenträger (Disketten, CD-Rs, aber auch neun Festplatten) übersteigen bereits den Umfang des gesamten digitalen Nachlassarchivs aus mehr als 10 Jahren; eine einfache Auswahl aus rund 1,7 Mio. Originaldateien ist nicht möglich. Dafür werden  innovative Softwarewerkzeuge zur automatischen Analyse großer, unstrukturierter Datenmengen entwickelt, die die Auswahl und Erschließung relevanter Dateien erst möglich machen.
 
-h1. About Center for Digital Matter HGK Basel
+h1. *About _Center for Digital Matter HGK Basel_*
 
 "Center for Digital Matter HGK Basel":https://www.fhnw.ch/de/die-fhnw/hochschulen/hgk/campus-der-kuenste/center-for-digital-matter
