@@ -4,7 +4,7 @@
 
 [[technical Infrastructure]]
 
-[[Automatisierung]]
+[[automating]]
 
 # usage
 
