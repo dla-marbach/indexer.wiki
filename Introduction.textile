@@ -1,16 +1,16 @@
-Willkommen auf den Handbuch-Seiten des neuen Indexer. Die einzelnen Kapital befinden sich aktuell in der Bearbeitung, werden aber in nächster Zeit mit relevanten Informationen zum Indexer-NG (next-generation) gefüllt.
+Welcome to the manual pages of the new indexer-software. The individual chapters are currently being processed, but in the near future they will be filled with relevant information about the indexer-ng (next-generation).
 
-h1. Zur Nutzung des Handbuches
+h1. *Manual Usage*
 
 h2. Navigation
 
-Alle Kapitel des Handbuches befinden sich derzeit auf der rechten Seite im "Pages"-Dropdownmenü. Sollen aber, nach Abschluss aller Arbeiten, in einer übersichtlichen Sidebar am rechten Rand dargestellt werden.
+All chapters of the manual can be found on the right side in the "pages" drop-down menu. After finishing all work, they should be displayed in a clear sidebar on the right side.
 
-h1. About DLA-Marbach
+h1. *About _Deutsches Literaturarchiv Marbach (DLA Marbach)_*
 
-Das Deutsche Literaturarchiv (DLA) in Friedrich Schillers Geburtsort Marbach am Neckar wurde am 12. Juli 1955 gegründet und im April 2005 in Deutsches Literaturarchiv Marbach umbenannt. Sein Träger ist der Verein Deutsche Schillergesellschaft e.V. Das Archiv ist das größte deutsche Literaturarchiv in einer freien Trägerschaft. Es ist Mitglied im Südwestdeutschen Bibliotheksverbund. "DLA Marbach auf Wikipedia":https://de.wikipedia.org/wiki/Deutsches_Literaturarchiv_Marbach
+The _German Literature Archive_ (DLA) in Friedrich Schiller's birthplace Marbach am Neckar was founded on 12 July 1955 and renamed in April 2005 in _Deutsches Literaturarchiv Marbach_. Its financier is the association _German Schiller Society e.V._ The archive is the largest German literature archive in a free sponsorship. It is a member of the Southwest German Library Network. "DLA Marbach on Wikipedia - German":https://de.wikipedia.org/wiki/Deutsches_Literaturarchiv_Marbach
 
-h2. About WDV
+h2. About the department _Wissenschaftliche Datenverarbeitung (scientific data processing) WDV_
 
 Aus dem Sammelauftrag des DLA erwächst eine besondere Verantwortung für die Erhaltung digitaler Unikate, die als »born digitals« prinzipiell nicht nachproduziert und auch nicht redundant erworben oder kooperativ erschlossen werden können.
 
