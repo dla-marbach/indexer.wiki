@@ -14,6 +14,6 @@
 
 [[Recherche]]
 
-# Dokumentation
+# Referenzen
 
 [[Anhang]]
