@@ -12,7 +12,7 @@
 
 # usage
 
-[[preparation data material]]
+[[preparation of your data]]
 
 [[indexing]]
 
