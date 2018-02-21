@@ -1,19 +1,17 @@
 h1. Technische Infrastruktur
 
-h2. Neuer Indexer (Indexer-NG)
+h2. Webzugang
 
-h3. Webzugang
+h2. SSH
 
-h3. SSH
+h2. MySQL/PHPmyAdmin
 
-h3. MySQL/PHPmyAdmin
+h2. Server
 
-h3. Server
+h2. Projektverwaltung
 
-h3. Projektverwaltung
+h2. Tickets
 
-h3. Tickets
+h2. Dokumentation
 
-h3. Dokumentation
-
-h3. Software-Repo
+h2. Software-Repo
