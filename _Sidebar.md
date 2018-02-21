@@ -1,6 +1,6 @@
 # How to use the manual
 
-[[INTRODUCTION]]
+[[INTRODUCTION all pages are drafts at the moment]]
 
 # installation
 
