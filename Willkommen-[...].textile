@@ -1,8 +1,8 @@
-[...] auf den Handbuch-Seiten des neuen Indexer. Diese Seiten befinden sich aktuell in der Konzeption, werden aber in nächster Zeit mit wichtigen Informationen zum Indexer-NG (next-generation) gefüllt.
+[...] auf den Handbuch-Seiten des neuen Indexer. Die einzelnen Kapital befinden sich aktuell in der Bearbeitung, werden aber in nächster Zeit mit relevanten Informationen zum Indexer-NG (next-generation) gefüllt.
 
 h1. Navigation
 
-Alle Kapitel des Handbuches finden sich auf der rechten Seite im "Pages"-Dropdown. Sollen aber, nach Abschluss aller Arbeiten, in einer übersichtlichen Sidebar am rechten Rand dargestellt werden.
+Alle Kapitel des Handbuches befinden sich derzeit auf der rechten Seite im "Pages"-Dropdownmenü. Sollen aber, nach Abschluss aller Arbeiten, in einer übersichtlichen Sidebar am rechten Rand dargestellt werden.
 
 h1. About DLA-Marbach
 
