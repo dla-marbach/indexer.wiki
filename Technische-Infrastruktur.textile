@@ -1,5 +1,3 @@
-h1. Technische Infrastruktur
-
 h2. Webzugang
 
 h2. SSH
