@@ -2,7 +2,7 @@
 
 [[installation]]
 
-[[Technische Infrastruktur]]
+[[Technical Infrastructure]]
 
 [[Automatisierung]]
 
