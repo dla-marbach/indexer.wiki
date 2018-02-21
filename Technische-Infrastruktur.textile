@@ -1,7 +1,5 @@
 h1. Technische Infrastruktur
 
-{{>toc}}
-
 h2. Neuer Indexer (Indexer-NG)
 
 h3. Webzugang
