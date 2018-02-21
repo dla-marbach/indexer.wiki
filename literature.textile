@@ -45,3 +45,12 @@ Archival Structures, Workflows and Distributed Systems, in: Society for Imaging 
 OASIS – Open Archiving System with Internet Sharing. The Final Report. EU-Project No. 2004 – 1475 / 001 – 001. Culture 2000. Staatliche Hochschule für Gestaltung Karlsruhe (Hrsg.). Karlsruhe 2007.
 
 Mobile Application Design. Neuer Studiengang an der HGK Zürich, in: Fraunhofer Gesellschaft – Institut Medienkommunikation (Hrsg.): cast 01. Living in mixed realities. Netzspannung.org. Bonn 2001, S. 335-336
+
+h2. publications of Heinz Werner Kramski
+
+Digitale Dokumente im Archiv, in: Lepper, Marcel/Raulff, Ulrich (Hg.): Handbuch Archiv. Geschichte, Aufgaben, Perspektiven. Stuttgart 2016, 178–197.
+
+"[zus. mit Jürgen Enge und Tabea Lurk]:
+Ordnungsstrukturen von der Floppy zur Festplatte. Zur Vereinnahmung komplexer digitaler Datensammlungen im Archivkontext, in: Beiträge des Workshops »Digitale Langzeitarchivierung« auf der Informatik 2013 am 20.09.2013 in Koblenz (= nestor edition Sonderheft 1), 2014, S. 3-13.":http://nbn-resolving.de/urn:nbn:de:0008-2014012419
+
+"[zus. mit Ulrich von Bülow]: »Es füllt sich der Speicher mit köstlicher Habe« – Erfahrungen mit digitalen Archivmaterialien im Deutschen Literaturarchiv Marbach, in: Robertson-von Trotha, Caroline Y./Hauser, Robert (Hg.): Neues Erbe. Aspekte, Perspektiven und Konsequenzen der digitalen Überlieferung, Karlsruhe 2011, 141-162.":http://dx.doi.org/10.5445/KSP/1000024230
