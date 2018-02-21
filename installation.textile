@@ -2,7 +2,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 h2. step 1
 
-this place later should include original screenshots
+There should be original screenshots on this spot, when everything is finished... 
 
 !https://upload.wikimedia.org/wikipedia/commons/1/1c/FuBK_testcard_vectorized.svg!
 
