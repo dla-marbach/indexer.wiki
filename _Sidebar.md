@@ -1,3 +1,7 @@
+# How to use the manual
+
+[[introduction]]
+
 # installation
 
 [[installation]]
