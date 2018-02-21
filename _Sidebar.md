@@ -1,4 +1,4 @@
-# How to use the manual
+# how to
 
 [[INTRODUCTION all pages are drafts at the moment]]
 
