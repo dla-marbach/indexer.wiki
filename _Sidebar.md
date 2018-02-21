@@ -1,6 +1,6 @@
 # installation
 
-[[Installation]]
+[[installation]]
 
 [[Technische Infrastruktur]]
 
