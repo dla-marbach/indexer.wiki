@@ -22,4 +22,4 @@
 
 [[supplements]]
 
-[[Literaturhinweise]]
+[[literature]]
