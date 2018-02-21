@@ -12,7 +12,7 @@ The _German Literature Archive_ (DLA) in Friedrich Schiller's birthplace Marbach
 
 h2. About the department _Wissenschaftliche Datenverarbeitung (scientific data processing) WDV_
 
-Aus dem Sammelauftrag des DLA erwächst eine besondere Verantwortung für die Erhaltung digitaler Unikate, die als »born digitals« prinzipiell nicht nachproduziert und auch nicht redundant erworben oder kooperativ erschlossen werden können.
+The collection mandate of the DLA gives rise to a special responsibility for the preservation of unique digital works which, as »born digitals«, can not be reproduced in principle and can not be acquired redundantly or cooperatively developed.
 
 Thomas Strittmatters Nachlass war im Jahr 2000 der erste mit digitalen Bestandteilen. Das DLA hat an diesem Beispiel einen Workflow zur Erhaltung und Erschließung von digitalen Nachlassobjekten entwickelt, der gut auf statisches, textuelles Material mit überschaubarem Umfang anwendbar ist.
 Die Zugänge vollständiger Autoren-PCs in der jüngeren Zeit zeigen aber, dass das an überschaubaren Disketten entwickelte Verfahren nicht für große Datenmengen skaliert.
