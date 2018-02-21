@@ -18,6 +18,8 @@ Thomas Strittmatter's remain was the first with digital components in 2000. The 
 
 This is exemplified by the estate of the media and literary scholar Friedrich Kittler (1943-2011): 756 replicated data media (floppy disks, CD-Rs, but also nine hard disks) already exceed the scope of the entire digital archive of more than 10 years; a simple selection out of around 1.7 million original files is not possible. For this purpose, innovative software tools were and still are developed for the automatic analysis of large, unstructured data volumes, which make the selection and development of relevant files possible in the first place. One of these tools is the _Indexer_ software.
 
+"Heinz Werner Kramski on DLA Marbach"http://www.dla-marbach.de/ueber-uns/mitarbeiterinnen-und-mitarbeiter/entwicklung/mitarbeiterinnen-und-mitarbeiter-entwicklung/?tx_lombegousers_pi2%5Bworker%5D=38&tx_lombegousers_pi2%5Baction%5D=show&tx_lombegousers_pi2%5Bcontroller%5D=Worker&cHash=df9aeb5022cfcac1d4d1c07e941ff883
+
 h2. *About _Center for Digital Matter HGK Basel_*
 
 "Center for Digital Matter HGK Basel":https://www.fhnw.ch/de/die-fhnw/hochschulen/hgk/campus-der-kuenste/center-for-digital-matter
