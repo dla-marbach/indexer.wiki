@@ -9,3 +9,9 @@ Alle Kapitel des Handbuches befinden sich derzeit auf der rechten Seite im "Page
 h1. About DLA-Marbach
 
 Das Deutsche Literaturarchiv (DLA) in Friedrich Schillers Geburtsort Marbach am Neckar wurde am 12. Juli 1955 gegründet und im April 2005 in Deutsches Literaturarchiv Marbach umbenannt. Sein Träger ist der Verein Deutsche Schillergesellschaft e.V. Das Archiv ist das größte deutsche Literaturarchiv in einer freien Trägerschaft. Es ist Mitglied im Südwestdeutschen Bibliotheksverbund. "DLA Marbach auf Wikipedia":https://de.wikipedia.org/wiki/Deutsches_Literaturarchiv_Marbach
+
+h1. About WDV
+
+Aus dem Sammelauftrag des DLA erwächst eine besondere Verantwortung für die Erhaltung digitaler Unikate, die als »born digitals« prinzipiell nicht nachproduziert und auch nicht redundant erworben oder kooperativ erschlossen werden können.
+
+Thomas Strittmatters Nachlass war im Jahr 2000 der erste mit digitalen Bestandteilen. Das DLA hat an diesem Beispiel einen Workflow zur Erhaltung und Erschließung von digitalen Nachlassobjekten entwickelt, der gut auf statisches, textuelles Material mit überschaubarem Umfang anwendbar ist.
