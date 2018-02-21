@@ -16,7 +16,7 @@
 
 [[indexing]]
 
-[[Recherche]]
+[[researching]]
 
 # references
 
