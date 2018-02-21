@@ -2,7 +2,7 @@
 
 h1. Indexer-NG
 
-h2. Navigation
+h2. Zur Nutzung des Handbuches
 
 Alle Kapitel des Handbuches befinden sich derzeit auf der rechten Seite im "Pages"-Dropdownmenü. Sollen aber, nach Abschluss aller Arbeiten, in einer übersichtlichen Sidebar am rechten Rand dargestellt werden.
 
