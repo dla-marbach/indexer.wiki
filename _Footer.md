@@ -1,1 +1,1 @@
-footer
+Besuchen Sie gern die Seiten des DLA_Marbach unter "DLA Marbach":http://www.dla-marbach.de/
