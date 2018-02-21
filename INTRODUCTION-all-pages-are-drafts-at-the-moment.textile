@@ -21,3 +21,4 @@ This is exemplified by the estate of the media and literary scholar Friedrich Ki
 h2. *About _Center for Digital Matter HGK Basel_*
 
 "Center for Digital Matter HGK Basel":https://www.fhnw.ch/de/die-fhnw/hochschulen/hgk/campus-der-kuenste/center-for-digital-matter
+"Jürgen Enge on HGK Basel":https://www.fhnw.ch/de/personen/juergen-enge
