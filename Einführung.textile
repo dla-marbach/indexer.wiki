@@ -1,4 +1,4 @@
-[...] auf den Handbuch-Seiten des neuen Indexer. Die einzelnen Kapital befinden sich aktuell in der Bearbeitung, werden aber in nächster Zeit mit relevanten Informationen zum Indexer-NG (next-generation) gefüllt.
+Willkommen auf den Handbuch-Seiten des neuen Indexer. Die einzelnen Kapital befinden sich aktuell in der Bearbeitung, werden aber in nächster Zeit mit relevanten Informationen zum Indexer-NG (next-generation) gefüllt.
 
 h1. Zur Nutzung des Handbuches
 
