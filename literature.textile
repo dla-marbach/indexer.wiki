@@ -1,13 +1,12 @@
 h2. publications of Jürgen Enge
 
-Library - Lab - Research. Eine Mediathek im Spannungsfeld zwischen Lehre und Forschung, zusammen mit Tabea Lurk in: o-bib. Das offene Bibliotheksjournal (Hrsg. Verein Deutscher Bibliothekarinnen und Bibliothekare e.V.). (2017) Bd. 4, No. 4, S. 162-175. 
-!DOI:https://doi.org/10.5282/o-bib/2017H4S162-175.!
+"Library - Lab - Research. Eine Mediathek im Spannungsfeld zwischen Lehre und Forschung, zusammen mit Tabea Lurk in: o-bib. Das offene Bibliotheksjournal (Hrsg. Verein Deutscher Bibliothekarinnen und Bibliothekare e.V.). (2017) Bd. 4, No. 4, S. 162-175.":https://doi.org/10.5282/o-bib/2017H4S162-175
 
-Openness in den Künsten - Ein Praxisbericht der Mediathek HGK FHNW Basel, zusammen mit Tabea Lurk in: IP - Informationspraxis (2017). Bd. 3, Nr. 1. DOI: 10.11588/ip.2017.1.35058 [Titel anhand dieser DOI in Citavi-Projekt &#xFC;bernehmen] [Titel anhand dieser DOI in Citavi-Projekt &#xFC;bernehmen] .
+"Openness in den Künsten - Ein Praxisbericht der Mediathek HGK FHNW Basel, zusammen mit Tabea Lurk in: IP - Informationspraxis (2017). Bd. 3, Nr. 1.":http://journals.ub.uni-heidelberg.de/index.php/ip/article/view/35058
 
-Exploring Friedrich Kittler’s Digital Legacy on Different Levels: Tools to Equip the Future Archivist, zusammen mit Heinz Werner Kramski in iPres 2016 - Proceedings of the 13th International Conference on Digital Preservation. Bern, Switzerland (Swiss National Library, Download from iPres 2016)
+"Exploring Friedrich Kittler’s Digital Legacy on Different Levels: Tools to Equip the Future Archivist, zusammen mit Heinz Werner Kramski in iPres 2016 - Proceedings of the 13th International Conference on Digital Preservation. Bern, Switzerland (Swiss National Library, Download from iPres 2016)":http://www.ipres2016.ch/frontend/organizers/media/iPRES2016/_PDF/IPR16.Proceedings_4_Web_Broschuere_Link.pdf
 
-Classification and Indexing of Complex Digital Objects with CIDOC CRM, zusammen mit Tabea Lurk, in: Society for Imaging Science & Technology (Hrsg.): IS&T Archiving Conference 2014. Berlin, Germany (ISBN 978-0-89208-309-1   ).
+Classification and Indexing of Complex Digital Objects with CIDOC CRM, zusammen mit Tabea Lurk, in: Society for Imaging Science & Technology (Hrsg.): IS&T Archiving Conference 2014. Berlin, Germany (ISBN 978-0-89208-309-1)
 
 »Arme Nachlassverwalter ... « – Herausforderungen, Erkenntnisse und Lösungsansätze bei der Aufbereitung komplexer digitaler Datensammlungen, zusammen mit Heinz Werner Kramski in: Jörg Filthaut (Hrsg.): Von der Übernahme zur Benutzung. Aktuelle Entwicklungen in der digitalen Archivierung. 18. Tagung des Arbeitskreises „Archivierung von Unterlagen aus digitalen Systemen“ am 11. und 12. März 2014 in Weimar (Schriften des Thüringischen Hauptstaatsarchivs Weimar, Bd. 6), Weimar 2014, S. 53-62.
 
@@ -17,7 +16,7 @@ Ordnungsstrukturen von der Floppy zur Festplatte. Zur Vereinnahmung komplexer di
 
 Operational Practices for a Digital Preservation and Restoration Protocol, zusammen mit Tabea Lurk, in: Vinzenz Hediger et al. (Hrsg.): Preserving and Exhibiting Media Art (s.o. ), S. 270–281.
 
-Emulation in the context of digital art and cultural heritage preservation zusammen mit Dragan Espenschied, Tabea Lurk in: PIK - Praxis der Informationsverarbeitung und Kommunikation, Band 35, Heft 4, ISSN (Online) 1865-8342, ISSN (Print) 0930-5157, DOI: 10.1515/pik-2012-0048   , November 2012, S. 245–254.
+"Emulation in the context of digital art and cultural heritage preservation zusammen mit Dragan Espenschied, Tabea Lurk in: PIK - Praxis der Informationsverarbeitung und Kommunikation, Band 35, Heft 4, ISSN (Online) 1865-8342, ISSN (Print) 0930-5157, DOI: 10.1515/pik-2012-0048, November 2012, S. 245–254.":http://dx.doi.org/10.1515/pik-2012-0048
 
 Digitale Archive als hybride Wissensräume, zusammen mit Tabea Lurk, in: RUNDBRIEF FOTOGRAFIE Vol. 19 (2012), No. 3, S. 5-10.
 
@@ -27,7 +26,7 @@ Umgang mit digitalen Daten, zusammen mit Tabea Lurk, in: Hedy Gaber, Dominik Lan
 
 Digitale Archivsysteme 2.0? Dokumentation. Erhaltung. Ereignis, zusammen mit Tabea Lurk, in: ZAK - Zentrum für Angewandte Kulturtechniken Karlsruhe (Hrsg.): Kulturelle Überlieferung Digital. Sammelband. KIT-Press Karlsruhe 2011 (ISBN 978-3-86644-737-0    , http://digbib.ubka.uni-karlsruhe.de/volltexte/1000024230 ), S. 93-117.
 
-Open Internet Gateways to Archives of Media Art, zusammen mit Andrzej Głowacz, Mikołaj Leszczuk, et. Al, in IEEE 2011. (DOI 10.1007/s11042-011-0784-3,  http://www.springerlink.com/content/44h787j14n587351/ ).
+"Open Internet Gateways to Archives of Media Art, zusammen mit Andrzej Głowacz, Mikołaj Leszczuk, et. Al, in IEEE 2011. (DOI 10.1007/s11042-011-0784-3)":http://www.springerlink.com/content/44h787j14n587351/
 
 Digitalisierung des Archivs im Internationalen Musikinstitut Darmstadt, zusammen mit Jürgen Krebber (ISBN 978-3-9812158-8-5    , EVA 2010 Konferenzband).
 
@@ -35,9 +34,9 @@ GAMA: Ein zentrales Internetportal für die Medienkunst, zusammen mit Andree Lü
 
 Vernetzte Archive - Das Gateway to Archives of Media Art (GAMA), zusammen mit Gabriele Blome et al., in: EVA - Electronic Imaging and the Visual Arts, Berlin, Nov. 11-13, 2009.
 
-Metadatenblatt zur Erfassung von Netzkunst, zusammen mit Tabea Lurk, Aktive Archive, in: http://www.aktivearchive.ch/fileuploads/pdfs/netzkunst_metadatenblatt.pdf .
+Metadatenblatt zur Erfassung von Netzkunst, zusammen mit Tabea Lurk, Aktive Archive
 
-OASIS Archive – Open Archiving System with Internet Sharing, zusammen mit Andrzej Głowacz, Mikołaj Leszczuk et al., in: Future Multimedia Networking, Lecture Notes in Computer Science, 2009, Volume 5630/2009, S. 254-259 (ISBN 978-3-642-02472-6    ).
+OASIS Archive – Open Archiving System with Internet Sharing, zusammen mit Andrzej Głowacz, Mikołaj Leszczuk et al., in: Future Multimedia Networking, Lecture Notes in Computer Science, 2009, Volume 5630/2009, S. 254-259 (ISBN 978-3-642-02472-6).
 
 The Architecture of Archives: Internal Structures and Organisation of Contemporary Media Archives, in: Architecture and digital archives: architecture in the digital age, a question of memory. Gollion 2008, S. 353-365.
 
