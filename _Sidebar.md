@@ -1,4 +1,4 @@
-# Installation
+# installation
 
 [[Installation]]
 
@@ -6,7 +6,7 @@
 
 [[Automatisierung]]
 
-# Benutzung
+# usage
 
 [[Vorbereitung Datenmaterial]]
 
@@ -14,7 +14,7 @@
 
 [[Recherche]]
 
-# Referenzen
+# references
 
 [[Anhang]]
 
