@@ -6,11 +6,11 @@ h2. Navigation
 
 All chapters of the manual can be found on the right side in the "pages" drop-down menu. After finishing all work, they should be displayed in a clear sidebar on the right side.
 
-h1. *About _Deutsches Literaturarchiv Marbach (DLA Marbach)_*
+h2. *About _Deutsches Literaturarchiv Marbach (DLA Marbach)_*
 
 The _German Literature Archive_ (DLA) in Friedrich Schiller's birthplace Marbach am Neckar was founded on 12 July 1955 and renamed in April 2005 in _Deutsches Literaturarchiv Marbach_. Its financier is the association _German Schiller Society e.V._ The archive is the largest German literature archive in a free sponsorship. It is a member of the Southwest German Library Network. "DLA Marbach on Wikipedia - German":https://de.wikipedia.org/wiki/Deutsches_Literaturarchiv_Marbach
 
-h2. About the department _Wissenschaftliche Datenverarbeitung (scientific data processing) WDV_
+h3. About the department _Wissenschaftliche Datenverarbeitung (scientific data processing) WDV_
 
 The collection mandate of the DLA gives rise to a special responsibility for the preservation of unique digital works which, as »born digitals«, can not be reproduced in principle and can not be acquired redundantly or cooperatively developed.
 
@@ -18,6 +18,6 @@ Thomas Strittmatter's remain was the first with digital components in 2000. The 
 
 This is exemplified by the estate of the media and literary scholar Friedrich Kittler (1943-2011): 756 replicated data media (floppy disks, CD-Rs, but also nine hard disks) already exceed the scope of the entire digital archive of more than 10 years; a simple selection out of around 1.7 million original files is not possible. For this purpose, innovative software tools were and still are developed for the automatic analysis of large, unstructured data volumes, which make the selection and development of relevant files possible in the first place. One of these tools is the _Indexer_ software.
 
-h1. *About _Center for Digital Matter HGK Basel_*
+h2. *About _Center for Digital Matter HGK Basel_*
 
 "Center for Digital Matter HGK Basel":https://www.fhnw.ch/de/die-fhnw/hochschulen/hgk/campus-der-kuenste/center-for-digital-matter
