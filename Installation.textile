@@ -2,7 +2,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 h2. Schritt 1
 
-
+"Hier soll später ein Original-Screenshot abgebildet werden":https://de.wikipedia.org/wiki/Testbild#/media/File:FuBK_testcard_vectorized.svg
 
 h2. Schritt 2
 
