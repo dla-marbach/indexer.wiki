@@ -1,6 +1,6 @@
 # How to use the manual
 
-[[introduction]]
+[[INTRODUCTION]]
 
 # installation
 
