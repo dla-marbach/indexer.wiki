@@ -20,6 +20,6 @@
 
 # references
 
-[[Anhang]]
+[[supplements]]
 
 [[Literaturhinweise]]
