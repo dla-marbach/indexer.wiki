@@ -1,25 +1,25 @@
-# how to
+# How to
 
 [[INTRODUCTION all pages are drafts at the moment]]
 
-# installation
+# Installation
 
-[[installation]]
+[[Installation]]
 
-[[technical Infrastructure]]
+[[Technical Infrastructure]]
 
-[[automating]]
+[[Automation]]
 
-# usage
+# Usage
 
-[[preparation of your data]]
+[[Preparation of your data]]
 
-[[indexing]]
+[[Indexing]]
 
-[[researching]]
+[[Researching]]
 
-# references
+# References
 
-[[supplements]]
+[[Supplements]]
 
-[[literature]]
+[[Literature]]
