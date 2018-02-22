@@ -1,4 +1,4 @@
-h2. publications of Jürgen Enge
+h2. Publications of Jürgen Enge
 
 "Library - Lab - Research. Eine Mediathek im Spannungsfeld zwischen Lehre und Forschung, zusammen mit Tabea Lurk in: o-bib. Das offene Bibliotheksjournal (Hrsg. Verein Deutscher Bibliothekarinnen und Bibliothekare e.V.). (2017) Bd. 4, No. 4, S. 162-175.":https://doi.org/10.5282/o-bib/2017H4S162-175
 
@@ -46,7 +46,7 @@ OASIS – Open Archiving System with Internet Sharing. The Final Report. EU-Proj
 
 Mobile Application Design. Neuer Studiengang an der HGK Zürich, in: Fraunhofer Gesellschaft – Institut Medienkommunikation (Hrsg.): cast 01. Living in mixed realities. Netzspannung.org. Bonn 2001, S. 335-336
 
-h2. publications of Heinz Werner Kramski
+h2. Publications of Heinz Werner Kramski
 
 Digitale Dokumente im Archiv, in: Lepper, Marcel/Raulff, Ulrich (Hg.): Handbuch Archiv. Geschichte, Aufgaben, Perspektiven. Stuttgart 2016, 178–197.
 
