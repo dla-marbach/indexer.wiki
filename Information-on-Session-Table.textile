@@ -1,0 +1,33 @@
+h3. bestandid
+
+h3. sessionid
+
+h3. name
+
+h3. basepath
+
+h3. datapath
+
+h3. localpath
+
+h3. mountpoint
+
+h3. mount
+
+h3. umount
+
+h3. fscharset
+
+h3. description
+
+h3. parent
+
+h3. group
+
+h3. solrpath
+
+h3. solrtime
+
+h3. ingesttime
+
+h3. ignore
