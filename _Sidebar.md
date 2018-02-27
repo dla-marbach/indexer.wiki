@@ -18,7 +18,7 @@
 
 [[Researching]]
 
-[[Researching]]
+[[Information on Session Table]]
 
 # References
 
