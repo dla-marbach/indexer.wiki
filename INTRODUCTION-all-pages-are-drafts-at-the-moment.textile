@@ -6,11 +6,11 @@ h2. Navigation
 
 All chapters of the manual can be found on the right side in the "pages" drop-down menu. After finishing all work, they should be displayed in a clear sidebar on the right side.
 
-h2. *About _Deutsches Literaturarchiv Marbach (DLA Marbach)_*
+h1. *About _Deutsches Literaturarchiv Marbach (DLA Marbach)_*
 
 The _German Literature Archive_ (DLA) in Friedrich Schiller's birthplace Marbach am Neckar was founded on 12 July 1955 and renamed in April 2005 in _Deutsches Literaturarchiv Marbach_. Its financier is the association _German Schiller Society e.V._ The archive is the largest German literature archive in a free sponsorship. It is a member of the Southwest German Library Network. "DLA Marbach on Wikipedia - German":https://de.wikipedia.org/wiki/Deutsches_Literaturarchiv_Marbach
 
-h3. About the department _Wissenschaftliche Datenverarbeitung (scientific data processing) WDV_
+h2. About the department _Wissenschaftliche Datenverarbeitung (scientific data processing) WDV_
 
 The collection mandate of the DLA gives rise to a special responsibility for the preservation of unique digital works which, as »born digitals«, can not be reproduced in principle and can not be acquired redundantly or cooperatively developed.
 
@@ -20,7 +20,7 @@ This is exemplified by the estate of the media and literary scholar Friedrich Ki
 
 "Heinz Werner Kramski on DLA Marbach":http://www.dla-marbach.de/ueber-uns/mitarbeiterinnen-und-mitarbeiter/entwicklung/mitarbeiterinnen-und-mitarbeiter-entwicklung/?tx_lombegousers_pi2%5Bworker%5D=38&tx_lombegousers_pi2%5Baction%5D=show&tx_lombegousers_pi2%5Bcontroller%5D=Worker&cHash=df9aeb5022cfcac1d4d1c07e941ff883
 
-h2. *About _Center for Digital Matter HGK Basel_*
+h1. *About _Center for Digital Matter HGK Basel_*
 
 "Center for Digital Matter HGK Basel":https://www.fhnw.ch/de/die-fhnw/hochschulen/hgk/campus-der-kuenste/center-for-digital-matter
 "Jürgen Enge on HGK Basel":https://www.fhnw.ch/de/personen/juergen-enge
