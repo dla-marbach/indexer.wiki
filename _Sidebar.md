@@ -16,7 +16,7 @@
 
 [[Indexing]]
 
-[[Researching]]
+[[Searching]]
 
 [[Information on Session Table]]
 
