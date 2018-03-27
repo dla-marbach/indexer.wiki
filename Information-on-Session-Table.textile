@@ -41,7 +41,7 @@ The column mount represents the complete command line for mounting an image, inc
 
 h3. umount
 
-The umount column represents the complete command line for un-mounting an image, including any options. The placeholder $$MOUNTPOINT$$ can be used for the content of mountpoint. If no image must be mounted and unmounted, leave this field blank.
+The umount column represents the complete command line for un-mounting an image, including any options. The placeholder @$$MOUNTPOINT$$@ can be used for the content of @mountpoint@. If no image must be mounted and unmounted, leave this field blank.
 
 h3. fscharset
 
