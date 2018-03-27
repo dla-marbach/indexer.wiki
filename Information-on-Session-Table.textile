@@ -1,3 +1,16 @@
+In order to process incoming data, the indexer needs reading access to the file systems or folders to be ingested. 
+
+In case of carrier based volumes like floppy disks, optical disks or hard drives, you are expected to create forensically correct sector images from the physical volumes first using @ddrescue@ or similar tools.
+
+These images then are made available in read-only mode by the indexer using the mount-command defined in @mount@. (The filesystem type is irrelevant, as long as it is supported by Linux.)
+
+The disk images are mounted to a temporary mount point (folder) specified as @mountpoint@.
+
+It is also possible to work on an incoming folder without mounting a sector image first; in this case simply provide the ingest folder both as @datapath@ <b>and</b> @mountpoint@.
+
+Incoming volumes or folders are called “Sessions” by the indexer. All basic information about the sessions will be held in the "session table" with the following contents.
+
+
 h3. bestandid
 
 This unique collection ID is for multitenancy. You can add as many multiple tenants as you need for your indexer projects.
@@ -20,11 +33,11 @@ The localpath is an internal base path where the indexer-software saves a copy o
 
 h3. mountpoint
 
-Temporary mount point for sector images (like /mnt) or identical to datapath in case of a file based ingest.
+Temporary mount point for sector images (like @/mnt@) or identical to datapath in case of a file based ingest.
 
 h3. mount
 
-The column mount represents the complete command line for mounting an image, including any options. Placeholders $$IMAGE$$ and $$MOUNTPOINT$$ can be used for the content of datapath and mountpoint. If no image must be mounted leave this field blank.
+The column mount represents the complete command line for mounting an image, including any options. Placeholders @$$IMAGE$$@ and @$$MOUNTPOINT$$@ can be used for the content of @datapath@ and @mountpoint@. If no image must be mounted leave this field blank.
 
 h3. umount
 
