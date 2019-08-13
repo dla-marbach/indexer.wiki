@@ -2,7 +2,9 @@ This text is highly WIP!
 
 h2. Sector Image Files of Hard Disks
 
-We assume you already have made a copy of a complete physical hard disk containing several partitions, e.g. @pc4_disk01_hd10.dd@. First we need to find the offsets to mount single partitions of interest. 
+We assume you already have made a copy of a complete physical hard disk containing several partitions, e.g. @pc4_disk01_hd10.dd@. 
+
+First we need to find the offsets to mount single partitions of interest. 
 
 The @fdisk@ command can also be applied to files:
 
