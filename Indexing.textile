@@ -1,0 +1,72 @@
+This text is highly WIP!
+
+h2. Recurse into Files and Folders
+
+Make sure the image files or folders to process are accessible under their names specified in the @session@ table.
+
+The first step is to make @Indexer@ recurse into the file hierarchy to ingest and fill the @file@ table with basic technical metadata.
+
+Log in as @root@ and start or attach to a @tmux@ session, so you can safely detach from long running jobs.
+
+Enter the directory where @recurse.php@ lives.
+
+It may be a good idea to capture all future console output to a logfile, so you can check for errors or success more easily. To do that start a log file with
+
+<pre>
+# script recurse.php.log.txt
+</pre>
+
+or whatever filename you prefer.
+
+Then start the ingest process with either
+
+<pre>
+# php recurse.php <group>
+</pre>
+
+or
+
+<pre>
+# php recurse.php <sessionid>
+</pre>
+
+depending on if you want to process a complete group of volumes or only a single volume/session.
+
+For example, to process all your optical disks you may run: 
+
+<pre>
+# php recurse.php od
+</pre>
+
+To process a single volume, specify its sessionid from the @session@ table:
+
+<pre>
+# php recurse.php 3008
+</pre>
+
+(See you @session@ table for valid @group@s and @sessionid@s.)
+
+While processing, @Indexer@ displays status information like this:
+
+<pre>
+dir: /mnt/usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16
+storeDir( 2018, usr/kde/3.5/share/apps/kgpg/icons/crystalsvg, usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16, 16x16, 3908524, 8 )
+recurse( .'/'.usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16, 3908525, 9 )
+#442049 2018: /mnt // actions // usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions ----
+dir: /mnt/usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions
+storeDir( 2018, usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16, usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions, actions, 3908525, 9 )
+recurse( .'/'.usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions, 3908526, 10 )
+#442050 2018: /mnt // kgpg_key1.png // usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions/kgpg_key1.png ----
+</pre>
+
+You can also watch the @file@ table grow.
+
+While processing, copies of the files ingested are placed in the @localpath@ cache folder, so further processing can take place without @datapath@ being mounted/accessible .
+
+After @recurse.php@ is finished, you should verify the number of new records and new sessions in the @file@ table to match expected results.
+
+There will also be some new performance data in the @throughput@ view. Calculating files per second is left as an excercise to the reader.
+
+h2. Get Basic MIME Information
+
+tbd
