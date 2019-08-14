@@ -35,7 +35,7 @@ Initial ingest ist done with the @recurse.php@ script. The general syntax is:
 
 <pre>
 Usage: php recurse.php <target> [update]
-Recursivly process <target> and ingest (new) files and folders. 
+Recursively process <target> and ingest (new) files and folders. 
 Modifies the "file" table.
   <target>              A group of volumes like "fd" or "hd", a single volume/session like "2018" or "all"
                           (see "session" table for valid groups or sessions).
