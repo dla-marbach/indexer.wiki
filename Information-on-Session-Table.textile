@@ -1,8 +1,8 @@
-In order to process incoming data, the indexer needs reading access to the file systems or folders to be ingested. 
+In order to process incoming data, @Indexer@ needs reading access to the file systems or folders to be ingested. 
 
 In case of carrier based volumes like floppy disks, optical disks or hard drives, you are expected to create forensically correct sector images from the physical volumes first using @ddrescue@ or similar tools.
 
-These images then are made available in read-only mode by the indexer using the mount-command defined in @mount@. (The filesystem type is irrelevant, as long as it is supported by Linux.)
+These images then are made available in read-only mode by the indexer using the mount-command defined in @mount@. (The file system type is irrelevant, as long as it is supported by Linux.)
 
 The disk images are mounted to a temporary mount point (folder) specified as @mountpoint@.
 
@@ -13,11 +13,11 @@ Incoming volumes or folders are called “Sessions” by the indexer. All basic 
 
 h3. bestandid
 
-This unique collection ID is for multitenancy. You can add as many multiple tenants as you need for your indexer projects.
+This unique collection ID is for multi tenancy. You can add as many multiple tenants as you need for your @Indexer@ projects.
 
 h3. sessionid
 
-The indexer needs a unique "session ID" for every incoming volume or data package. Most indexer scripts take a sessionid as an argument to work on.
+The indexer needs a unique "session ID" for every incoming volume or data package. Most @Indexer@ scripts take a @sessionid@ as an argument to work on.
 
 h3. name
 
@@ -29,19 +29,19 @@ The full qualified path (including absolute folder hierarchy, filename and exten
 
 h3. localpath
 
-The localpath is an internal base path where the indexer-software saves a copy of all incoming data using an artificial name. It includes the bestandid and the group.
+The @localpath@ is an internal base path where the indexer-software caches a copy of all incoming data using an artificial name. It includes the @bestandid@ and the @group@.
 
 h3. mountpoint
 
-Temporary mount point for sector images (like @/mnt@) or identical to datapath in case of a file based ingest.
+Temporary mount point for sector images (like @/mnt@) or identical to @datapath@ in case of a file based ingest.
 
 h3. mount
 
-The column mount represents the complete command line for mounting an image, including any options. Placeholders @$$IMAGE$$@ and @$$MOUNTPOINT$$@ can be used for the content of @datapath@ and @mountpoint@. If no image must be mounted leave this field blank.
+The column @mount@ represents the complete command line for mounting an image, including any options. Placeholders @$$IMAGE$$@ and @$$MOUNTPOINT$$@ can be used for the content of @datapath@ and @mountpoint@. If no image must be mounted, leave this field blank.
 
 h3. umount
 
-The umount column represents the complete command line for un-mounting an image, including any options. The placeholder @$$MOUNTPOINT$$@ can be used for the content of @mountpoint@. If no image must be mounted and unmounted, leave this field blank.
+The @umount@ column represents the complete command line for unmounting an image, including any options. The placeholder @$$MOUNTPOINT$$@ can be used for the content of @mountpoint@. If no image must be mounted and unmounted, leave this field blank.
 
 h3. fscharset
 
@@ -53,7 +53,7 @@ This is an optional column for further describing your volumes.
 
 h3. group
 
-In the group column you additionally specify the class of the volume to build large groups like “fd” for floppy disks, “od” for optical disks or “hd” for hard drives. Most indexer scripts which take a sessionid as an argument also accept a group name to work on a set of sessions/volumes.
+In the @group@ column you additionally specify the class of the volume to build large groups like “fd” for floppy disks, “od” for optical disks or “hd” for hard drives. Most @Indexer@ scripts which take a @sessionid@ as an argument also accept a @group name@ to work on a set of sessions/volumes.
 
 h3. solrpath
 
@@ -61,12 +61,12 @@ Points to the solrcore.
 
 h3. solrtime
 
-Indicates the time at which the session’s metadata was transferred into SOLR.
+Indicates the time at which the session’s metadata was transferred into SOLR. Leave @NULL@ for newly defined sessions.
 
 h3. ingesttime
 
-Indicates the time when the volume was successfully ingested into the file table with recurse.php.
+Indicates the time when the volume was successfully ingested into the file table with @recurse.php@. Leave @NULL@ for newly defined sessions.
 
 h3. ignore
 
-You can exclude volumes from being processed by entering a “1” into the ignore column. Useful for bad volumes which cannot be mounted successfully.
+You can exclude volumes from being processed by entering a “1” into the @ignore@ column. Useful for bad volumes which cannot be mounted successfully.
