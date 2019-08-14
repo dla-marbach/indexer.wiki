@@ -33,7 +33,7 @@ The @localpath@ is an internal base path where the indexer-software caches a cop
 
 h3. mountpoint
 
-Temporary mount point for sector images (like @/mnt@) or identical to @datapath@ in case of a file based ingest.
+Temporary mount point for sector images (like @/mnt@) or empty in case of a file based ingest.
 
 h3. mount
 
