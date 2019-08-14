@@ -146,7 +146,7 @@ h2. Clear a Volume's (Sessions's) Data
 
 Sometimes, you may want to clear a volume's data from the database and from the SOLR index as well. Whether it's to start over with a better image file, or because it turned out to be irrelevant.
 
-Do do this, rund the following script:
+Do do this, run the following script:
 
 <pre>
 php clearsession.php <session>
