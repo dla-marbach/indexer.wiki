@@ -55,4 +55,4 @@ Simply do not specify an offset in your @mount@ command.
 
 h2. A Folder full of Files
 
-If you want to recursivly process a folder full of files (and not an image file) simply point @datapath@ to that folder and leave the @mount@ column empty.
+If you want to recursively process a folder full of files (and not an image file) simply point @datapath@ to that folder and leave the @mount@ column empty.
