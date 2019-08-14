@@ -39,11 +39,11 @@ and use the result as in
 # mount -o ro,loop,offset=575769600 pc4_disk01_hd10.dd /mnt
 </pre>
 
-This should give you a valid file hierarchy below @/mnt@. If @mount@ complaints about a missing filesystem type, the offset is most probably wrong.
+This should give you a valid file hierarchy below @/mnt@. If @mount@ complaints about a missing file system type, the offset is most probably wrong.
 
 If manual mounting goes well, insert a new row into the @session@ table of your database and fill in all necessary information - most importantly a unique @sessionid@, @datapath@ which points to your image file and the correct @mount@ command.
 
-Recent versions of @Indexer@ will do a temporary mount by itself and do not need pre-mounted filesystems any more.
+Recent versions of @Indexer@ will do a temporary mount by itself and do not need pre-mounted file systems anymore.
 
 h2. Sector Image Files of Floppy Disks
 
