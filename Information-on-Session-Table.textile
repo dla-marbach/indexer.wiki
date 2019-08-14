@@ -6,7 +6,7 @@ These images then are made available in read-only mode by the indexer using the 
 
 The disk images are mounted to a temporary mount point (folder) specified as @mountpoint@.
 
-It is also possible to work on an incoming folder without mounting a sector image first; in this case simply provide the ingest folder both as @datapath@ <b>and</b> @mountpoint@.
+It is also possible to work on an incoming folder without mounting a sector image first; in this case simply provide the ingest folder both as @datapath@ and leave  @mount@ and @mountpoint@ empty.
 
 Incoming volumes or folders are called “Sessions” by the indexer. All basic information about the sessions will be held in the "session table" with the following contents.
 
