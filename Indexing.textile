@@ -13,7 +13,7 @@ h2. Recurse into Files and Folders
 
 h3. Prerequisites
 
-Make sure the image files or folders to process are accessible under their names specified in the "@session@ table":[[Information on Session Table]].
+Make sure the image files or folders to process are accessible under their names specified in the [[session table|Information on Session Table]].
 
 h3. Ingest
 
@@ -58,7 +58,7 @@ To process a single volume, specify its @sessionid@ from the @session@ table:
 # php recurse.php 2018
 </pre>
 
-(See you @session@ table for valid groups and session IDs.)
+(See you [[session table|Information on Session Table]] for valid groups and session IDs.)
 
 While running, @recurse.php@ displays status information like this:
 
