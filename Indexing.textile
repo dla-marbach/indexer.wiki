@@ -130,7 +130,7 @@ h3. Matching
 To match all files against the NSRL, run the following scripts:
 # @php index.php md5 <target>@
 ** Adds MD5 checksums to the @file@ table.
-# @php index.php nsrl <target>
+# @php index.php nsrl <target>@
 ** NSRL @ProductCode@, if MD5 checksums match
 ** Modifies the @info_nsrl@ table.
 
