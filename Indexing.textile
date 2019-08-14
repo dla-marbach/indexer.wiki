@@ -52,7 +52,7 @@ For example, to process all your optical disks you may run:
 # php recurse.php od
 </pre>
 
-To process a single volume, specify its sessionid from the @session@ table:
+To process a single volume, specify its @sessionid@ from the @session@ table:
 
 <pre>
 # php recurse.php 2018
