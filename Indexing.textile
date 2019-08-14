@@ -5,7 +5,7 @@ Please note that the steps described here must be carried out in the specified o
 # "Recurse into Files and Folders":#Recurse-into-Files-and-Folders
 # Optional: "Recurse into Archives (Containers)":#Recurse-into-Archives-Containers
 # "General File Format Recognition and Characterization":#General-File-Format-Recognition-and-Characterization
-# "Specific File Format Recognition and Characterization":#Specific-File-Format-Recognition-and-Characterization
+# "Specific File Format Characterization":#Specific-File-Format-Characterization
 # "Match against the National Software Reference Library NSRL":#Match-against-the-National-Software-Reference-Library-NSRL
 # "Build or enrich the SOLR Index":#Build-or-enrich-the-SOLR-Index
 
@@ -107,7 +107,7 @@ For general file format recognition and characterization, run the following scri
 ** General MIME info and "PRONOM":http://www.nationalarchives.gov.uk/PRONOM/Default.aspx IDs, based on "Siegfried":https://www.itforarchivists.com/siegfried/
 ** Modifies the @info_siegfried@ table.
 
-h2. Specific File Format Recognition and Characterization
+h2. Specific File Format Characterization
 
 For specific file format characterization, full text extraction and thumbnail generation, run the following scripts:
 
