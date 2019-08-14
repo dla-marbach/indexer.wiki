@@ -138,7 +138,7 @@ To match all files against the NSRL, run the following scripts:
 
 h2. Build or enrich the SOLR Index
 
-For faster search, all relevant data is transfered into a SOLR index. Do do this, rund the following script:
+For faster search, all relevant data is transfered into a SOLR index. Do do this, run the following script:
 
 <pre>
 php solr.php <target>
