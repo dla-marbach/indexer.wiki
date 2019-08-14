@@ -41,7 +41,7 @@ and use the result as in
 
 This should give you a valid file hierarchy below @/mnt@. If @mount@ complaints about a missing file system type, the offset is most probably wrong.
 
-If manual mounting goes well, insert a new row into the @session@ table of your database and fill in all necessary information - most importantly a unique @sessionid@, @datapath@ which points to your image file and the correct @mount@ command.
+If manual mounting goes well, insert a new row into the [[session table|Information on Session Table]] of your database and fill in all necessary information - most importantly a unique @sessionid@, @datapath@ which points to your image file and the correct @mount@ command.
 
 Recent versions of @Indexer@ will do a temporary mount by itself and do not need pre-mounted file systems anymore.
 
