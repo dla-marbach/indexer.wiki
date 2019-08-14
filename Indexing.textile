@@ -1,14 +1,13 @@
-S.a. https://teamwork.dla-marbach.de:54012/issues/774
-
 This page is very much WIP!
 
 Please note that the steps described here must be carried out in the specified order.
 
 # "Recurse into Files and Folders":#Recurse-into-Files-and-Folders
-# Optional: Recurse into Archives (Containers)
+# Optional: "Recurse into Archives (Containers)":#Recurse-into-Archives-Containers
 # "General File Format Recognition and Characterization":#General-File-Format-Recognition-and-Characterization
-# Specific File Format Recognition and Characterization
-# Build the SOLR Index
+# "Specific File Format Recognition and Characterization":#Specific-File-Format-Recognition-and-Characterization
+# "Match against the National Software Reference Library NSRL":#Match-against-the-National-Software-Reference-Library-NSRL
+# "Build or enrich the SOLR Index":#Build-or-enrich-the-SOLR-Index
 
 h2. Recurse into Files and Folders
 
@@ -16,16 +15,7 @@ h3. Prerequisites
 
 Make sure the image files or folders to process are accessible under their names specified in the @session@ table.
 
-h3. recurse.php
-
-<pre>
-Usage: php recurse.php <target> [update]
-Recursivly process <target> and ingest (new) files and folders. Builds the "file" table.
-  <target>              A group of volumes like "fd" or "hd", a single volume/session like "2018" or "all".
-                          By default skips every session which is already present in the "file" table.
-  update                Don't skip sessions already present and look for new files.
-See also: clearsession.php
-</pre>
+h3. Ingest
 
 The first step is to make @Indexer@ recurse into the file hierarchy to ingest and fill the @file@ table with basic technical metadata, comparable to a directory listing.
 
@@ -41,19 +31,20 @@ It may be a good idea to capture all future console output to a logfile, so you 
 
 or whatever filename you prefer.
 
-Then start the ingest process with either
+Initial ingest ist done with the @recurse.php@ script. The general syntax is:
 
 <pre>
-# php recurse.php <group>
+Usage: php recurse.php <target> [update]
+Recursivly process <target> and ingest (new) files and folders. 
+Modifies the "file" table.
+  <target>              A group of volumes like "fd" or "hd", a single volume/session like "2018" or "all"
+                          (see "session" table for valid groups or sessions).
+                          By default skips every session which is already present in the "file" table with at
+                          least one file or folder.
+  update                Don't skip sessions already present and look for new files.
+                          Useful if a previous run was interrupted.
+See also: clearsession.php
 </pre>
-
-or
-
-<pre>
-# php recurse.php <sessionid>
-</pre>
-
-depending on if you want to process a complete group of volumes or only a single volume/session.
 
 For example, to process all your optical disks you may run: 
 
@@ -64,14 +55,15 @@ For example, to process all your optical disks you may run:
 To process a single volume, specify its sessionid from the @session@ table:
 
 <pre>
-# php recurse.php 3008
+# php recurse.php 2018
 </pre>
 
-(See you @session@ table for valid @group@s and @sessionid@s.)
+(See you @session@ table for valid groups and sessionids.)
 
-While processing, @Indexer@ displays status information like this:
+While running, @Indexer@ displays status information like this:
 
 <pre>
+[...]
 dir: /mnt/usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16
 storeDir( 2018, usr/kde/3.5/share/apps/kgpg/icons/crystalsvg, usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16, 16x16, 3908524, 8 )
 recurse( .'/'.usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16, 3908525, 9 )
@@ -80,15 +72,16 @@ dir: /mnt/usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions
 storeDir( 2018, usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16, usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions, actions, 3908525, 9 )
 recurse( .'/'.usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions, 3908526, 10 )
 #442050 2018: /mnt // kgpg_key1.png // usr/kde/3.5/share/apps/kgpg/icons/crystalsvg/16x16/actions/kgpg_key1.png ----
+[...]
 </pre>
 
 You can also watch the @file@ table grow.
 
 While processing, copies of the files ingested are placed in the @localpath@ cache folder, so further processing can take place without @datapath@ being mounted/accessible .
 
-After @recurse.php@ is finished, you should verify the number of new records and new sessions in the @file@ table to match expected results.
+After @recurse.php@ is finished, you should verify the number of new records and new sessions in the @file@ table to match the expected results.
 
-There will also be some new performance data in the @throughput@ view. Calculating files per second is left as an excercise to the reader.
+There will also be some new performance data in the @throughput@ view. Depending on your setup, @recurse.php@ will ingest about 100 files per second.
 
 h2. Recurse into Archives (Containers)
 
@@ -100,43 +93,61 @@ For general file format recognition and characterization, run the following scri
 
 # @php index.php libmagic <target>@
 ** General technical metadata and MIME info, based on the @file@ command
+** Runs at about 170 files per second.
 ** Modifies the @info_libmagic@ table.
 # @php index.php gvfsinfo <target>@
-** General technical metadata and MIME info, based on the GNOME @gvfsinfo@ command
-** Modifies the @info_gvfsinfo@ table.
+** General technical metadata and MIME info, based on the GNOME @gvfs-info@ command
+** Modifies the @info_gvfs_info@ table.
 # @php index.php tika <target>@ 
 ** General MIME info and full text extraction, based on Apache Tika
 ** Modifies the @info_tika@ table.
 # @php index.php siegfried <target>@
 ** General MIME info and "PRONOM":http://www.nationalarchives.gov.uk/PRONOM/Default.aspx IDs, based on "Siegfried":https://www.itforarchivists.com/siegfried/
-** Modifies the @info_gvfsinfo@ table.
+** Modifies the @info_siegfried@ table.
 
 h2. Specific File Format Recognition and Characterization
 
 For specific file format characterization, full text extraction and thumbnail generation, run the following scripts:
 
 # @php index.php imagemagick <target>@
-** Technical metadata and thmubnails for graphical file formats, based on Imagemagick
+** Technical metadata and thumbnails for graphical file formats, based on Imagemagick
 ** Modifies the @info_imagick@ table.
 # @php index.php avconv <target>@
 ** Technical metadata for audio and video file formats, based on ??
 ** Modifies the @info_avconv@ table.
 # @php index.php antiword <target>@
-** Self-descriptive metadata and full text extraction for very old MS-Word files, based on ??
+** Self-descriptive metadata and full text extraction for old MS-Word files, based on ??
 ** Modifies the @info_antiword@ table.
 
-h2. National Software Reference Library NSRL
+h2. Match against the National Software Reference Library NSRL
 
 h3. Prerequisites
 
-A local copy of the NSRL must be set upo as decribed in tbd.
+A local copy of the NSRL must be set up as decribed in ...
+
+h3. Matching
 
 To match all files against the NSRL, run the following scripts:
 # @php index.php md5 <target>@
 ** Adds MD5 checksums to the @file@ table.
 # @php index.php nsrl <target>
+** NSRL @ProductCode@, if MD5 checksums match
 ** Modifies the @info_nsrl@ table.
 
-h2. Build the SOLR Index
+h2. Build or enrich the SOLR Index
 
-tbd
+For faster search, all relevant data is transfered into a SOLR index. Do do this, rund the following script:
+
+<pre>
+php solr.php <target>
+</pre>
+
+h2. Clear a Volume's (Sessions's) Data
+
+Sometimes, you may want to clear a volume's data from the database and from the SOLR index as well. Whether it's to start over with a better image file, or because it turned out to be irrelevant.
+
+Do do this, rund the following script:
+
+<pre>
+php clearsession.php <session>
+</pre>
