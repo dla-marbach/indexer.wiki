@@ -1,10 +1,33 @@
-This text is highly WIP!
+S.a. https://teamwork.dla-marbach.de:54012/issues/774
+
+This page is very much WIP!
+
+Please note that the steps described here must be carried out in the specified order.
+
+# "Recurse into Files and Folders":#Recurse-into-Files-and-Folders
+# Optional: Recurse into Archives (Containers)
+# "General File Format Recognition and Characterization":#General-File-Format-Recognition-and-Characterization
+# Specific File Format Recognition and Characterization
+# Build the SOLR Index
 
 h2. Recurse into Files and Folders
 
+h3. Prerequisites
+
 Make sure the image files or folders to process are accessible under their names specified in the @session@ table.
 
-The first step is to make @Indexer@ recurse into the file hierarchy to ingest and fill the @file@ table with basic technical metadata.
+h3. recurse.php
+
+<pre>
+Usage: php recurse.php <target> [update]
+Recursivly process <target> and ingest (new) files and folders. Builds the "file" table.
+  <target>              A group of volumes like "fd" or "hd", a single volume/session like "2018" or "all".
+                          By default skips every session which is already present in the "file" table.
+  update                Don't skip sessions already present and look for new files.
+See also: clearsession.php
+</pre>
+
+The first step is to make @Indexer@ recurse into the file hierarchy to ingest and fill the @file@ table with basic technical metadata, comparable to a directory listing.
 
 Log in as @root@ and start or attach to a @tmux@ session, so you can safely detach from long running jobs.
 
@@ -67,6 +90,53 @@ After @recurse.php@ is finished, you should verify the number of new records and
 
 There will also be some new performance data in the @throughput@ view. Calculating files per second is left as an excercise to the reader.
 
-h2. Get Basic MIME Information
+h2. Recurse into Archives (Containers)
+
+tbd, skipped for now.
+
+h2. General File Format Recognition and Characterization
+
+For general file format recognition and characterization, run the following scripts:
+
+# @php index.php libmagic <target>@
+** General technical metadata and MIME info, based on the @file@ command
+** Modifies the @info_libmagic@ table.
+# @php index.php gvfsinfo <target>@
+** General technical metadata and MIME info, based on the GNOME @gvfsinfo@ command
+** Modifies the @info_gvfsinfo@ table.
+# @php index.php tika <target>@ 
+** General MIME info and full text extraction, based on Apache Tika
+** Modifies the @info_tika@ table.
+# @php index.php siegfried <target>@
+** General MIME info and "PRONOM":http://www.nationalarchives.gov.uk/PRONOM/Default.aspx IDs, based on "Siegfried":https://www.itforarchivists.com/siegfried/
+** Modifies the @info_gvfsinfo@ table.
+
+h2. Specific File Format Recognition and Characterization
+
+For specific file format characterization, full text extraction and thumbnail generation, run the following scripts:
+
+# @php index.php imagemagick <target>@
+** Technical metadata and thmubnails for graphical file formats, based on Imagemagick
+** Modifies the @info_imagick@ table.
+# @php index.php avconv <target>@
+** Technical metadata for audio and video file formats, based on ??
+** Modifies the @info_avconv@ table.
+# @php index.php antiword <target>@
+** Self-descriptive metadata and full text extraction for very old MS-Word files, based on ??
+** Modifies the @info_antiword@ table.
+
+h2. National Software Reference Library NSRL
+
+h3. Prerequisites
+
+A local copy of the NSRL must be set upo as decribed in tbd.
+
+To match all files against the NSRL, run the following scripts:
+# @php index.php md5 <target>@
+** Adds MD5 checksums to the @file@ table.
+# @php index.php nsrl <target>
+** Modifies the @info_nsrl@ table.
+
+h2. Build the SOLR Index
 
 tbd
