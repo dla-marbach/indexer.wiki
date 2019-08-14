@@ -58,9 +58,9 @@ To process a single volume, specify its @sessionid@ from the @session@ table:
 # php recurse.php 2018
 </pre>
 
-(See you @session@ table for valid groups and sessionids.)
+(See you @session@ table for valid groups and session IDs.)
 
-While running, @Indexer@ displays status information like this:
+While running, @recurse.php@ displays status information like this:
 
 <pre>
 [...]
