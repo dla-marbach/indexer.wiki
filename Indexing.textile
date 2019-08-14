@@ -93,11 +93,12 @@ For general file format recognition and characterization, run the following scri
 
 # @php index.php libmagic <target>@
 ** General technical metadata and MIME info, based on the @file@ command
-** Runs at about 170 files per second.
 ** Modifies the @info_libmagic@ table.
+** Runs at about 170 files per second.
 # @php index.php gvfsinfo <target>@
 ** General technical metadata and MIME info, based on the GNOME @gvfs-info@ command
 ** Modifies the @info_gvfs_info@ table.
+** Runs at about 100 files per second.
 # @php index.php tika <target>@ 
 ** General MIME info and full text extraction, based on Apache Tika
 ** Modifies the @info_tika@ table.
