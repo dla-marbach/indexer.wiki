@@ -1,4 +1,4 @@
-This page is very much WIP!
+This text is WIP!
 
 Please note that the steps described here must be carried out in the specified order.
 
