@@ -94,7 +94,7 @@ For general file format recognition and characterization, run the following scri
 # @php index.php libmagic <target>@
 ** General technical metadata and MIME info, based on the @file@ command
 ** Modifies the @info_libmagic@ table.
-** Runs at about 170 files per second.
+** Runs at about 170 files per second (at DLA Marbach - your mileage may vary)
 # @php index.php gvfsinfo <target>@
 ** General technical metadata and MIME info, based on the GNOME @gvfs-info@ command
 ** Modifies the @info_gvfs_info@ table.
@@ -106,6 +106,7 @@ For general file format recognition and characterization, run the following scri
 # @php index.php siegfried <target>@
 ** General MIME info and "PRONOM":http://www.nationalarchives.gov.uk/PRONOM/Default.aspx IDs, based on "Siegfried":https://www.itforarchivists.com/siegfried/
 ** Modifies the @info_siegfried@ table.
+** Runs at about 12 files per second.
 
 h2. Specific File Format Characterization
 
@@ -114,12 +115,15 @@ For specific file format characterization, full text extraction and thumbnail ge
 # @php index.php imagemagick <target>@
 ** Technical metadata and thumbnails for graphical file formats, based on Imagemagick
 ** Modifies the @info_imagick@ table.
+** Runs at about 9 files per second.
 # @php index.php avconv <target>@
 ** Technical metadata for audio and video file formats, based on ??
 ** Modifies the @info_avconv@ table.
+** Runs at about 16 files per second.
 # @php index.php antiword <target>@
 ** Self-descriptive metadata and full text extraction for old MS-Word files, based on ??
 ** Modifies the @info_antiword@ table.
+** Runs at about 80 files per second.
 
 h2. Match against the National Software Reference Library NSRL
 
@@ -132,9 +136,11 @@ h3. Matching
 To match all files against the NSRL, run the following scripts:
 # @php index.php md5 <target>@
 ** Adds MD5 checksums to the @file@ table.
+** Runs at about 220 files per second.
 # @php index.php nsrl <target>@
 ** NSRL @ProductCode@, if MD5 checksums match
 ** Modifies the @info_nsrl@ table.
+** Runs at about ... files per second.
 
 h2. Build or enrich the SOLR Index
 
