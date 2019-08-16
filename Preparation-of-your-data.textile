@@ -1,4 +1,4 @@
-This text is highly WIP!
+This text is WIP!
 
 h2. Sector Image Files of Hard Disks
 
